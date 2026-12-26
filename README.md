@@ -36,4 +36,4 @@ I turn messy requirements into web apps that feel simple to use, and stay simple
 ## Tools
 
 **Daily:** React, TypeScript, JavaScript, REST APIs, Vite<br>
-**Also:** Next.js, NestJS, MongoDB, Supabase, React Query, Storybook
+**Also:** Next.js, Astro, NestJS, Supabase, MongoDB, Stripe, Docker, React Query, Vitest, Storybook
