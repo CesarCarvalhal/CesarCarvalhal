@@ -16,6 +16,11 @@ I turn messy requirements into web apps that feel simple to use, and stay simple
 **[DROPZONE](https://dropzone-ten-plum.vercel.app/es)**: sneaker and streetwear store with Stripe checkout, a role-based back office for stock, orders and returns, and raffles with a verifiable live draw.<br>
 <sub>Next.js · React · TypeScript · Supabase · Stripe · Vitest</sub>
 
+<a href="https://spendflow-five.vercel.app/"><img src="assets/spendflow.webp" width="100%" alt="SpendFlow finance overview with pending approvals and team budgets"></a>
+
+**[SpendFlow](https://spendflow-five.vercel.app/)** ([code](https://github.com/CesarCarvalhal/spendflow)): multi-company SaaS for purchase requests and expenses, with step-by-step approvals, team budgets that can't be spent twice, and a visual form builder.<br>
+<sub>React · TypeScript · NestJS · Prisma · PostgreSQL · Tailwind CSS</sub>
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -32,9 +37,6 @@ I turn messy requirements into web apps that feel simple to use, and stay simple
     </td>
   </tr>
 </table>
-
-**[SpendFlow](https://github.com/CesarCarvalhal/spendflow)**: multi-company SaaS for purchase requests and expenses, with step-by-step approvals, team budgets that can't be spent twice, and a visual form builder.<br>
-<sub>React · TypeScript · NestJS · Prisma · PostgreSQL · Tailwind CSS</sub>
 
 ## Tools
 
