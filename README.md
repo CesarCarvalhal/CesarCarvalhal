@@ -33,7 +33,10 @@ I turn messy requirements into web apps that feel simple to use, and stay simple
   </tr>
 </table>
 
+**[SpendFlow](https://github.com/CesarCarvalhal/spendflow)**: multi-company SaaS for purchase requests and expenses, with step-by-step approvals, team budgets that can't be spent twice, and a visual form builder.<br>
+<sub>React · TypeScript · NestJS · Prisma · PostgreSQL · Tailwind CSS</sub>
+
 ## Tools
 
 **Daily:** React, TypeScript, JavaScript, REST APIs, Vite<br>
-**Also:** Next.js, Astro, NestJS, Supabase, MongoDB, Stripe, Docker, React Query, Vitest, Storybook
+**Also:** Next.js, Astro, NestJS, PostgreSQL, Prisma, Supabase, MongoDB, Stripe, Docker, React Query, Vitest, Storybook
